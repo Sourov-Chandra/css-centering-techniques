@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin-top: 10px;
+}
+
+
+/* Part -1 : Horizontally centering a text / image / element: */
+
+
+.center  {
+    text-align: center;
+    border: 4px solid purple;
+    padding: 30px;
+    margin-bottom: 10px;
+}
+
+.center2 {
+    padding: 10px;
+    width: 50%;
+    border: 3px solid red;
+    margin: auto;
+    text-align: center;
+}
+
+div img {
+    width: 100px;
+    height: 100px;
+    display: block;
+    margin: 0 auto;
+}
